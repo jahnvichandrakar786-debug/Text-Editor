@@ -45,7 +45,7 @@ def save_file():
      file_path=filedialog.asksaveasfilename(
           defaultextension=".txt",
           filetypes=[("text files","*.txt")]
-          
+            
      )
      if file_path:
           with open(file_path,"w") as file:
